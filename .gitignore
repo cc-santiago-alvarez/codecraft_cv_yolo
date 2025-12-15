@@ -1,0 +1,4 @@
+datasets/
+processed_images/
+runs/
+.venv
